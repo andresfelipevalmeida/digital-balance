@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320"><rect width="640" height="320" rx="20" fill="#E6F3F1"/>
+<circle cx="120" cy="150" r="54" fill="#1B7F7A"/>
+<path d="M120 118c-15 0-24 11-24 26v16l-9 11h66l-9-11v-16c0-15-9-26-24-26z" fill="#fff"/>
+<circle cx="120" cy="184" r="7" fill="#fff"/>
+<circle cx="146" cy="114" r="10" fill="#E8A33D"/>
+<rect x="282" y="58" width="76" height="140" rx="14" fill="#fff" stroke="#10303A" stroke-width="5"/>
+<rect x="296" y="80" width="48" height="10" rx="5" fill="#BFD9D5"/>
+<rect x="296" y="102" width="48" height="10" rx="5" fill="#BFD9D5"/>
+<rect x="296" y="124" width="30" height="10" rx="5" fill="#BFD9D5"/>
+<circle cx="320" cy="176" r="6" fill="#10303A"/>
+<circle cx="520" cy="150" r="54" fill="#E8A33D"/>
+<polygon points="520.0,118.0 528.2,138.7 550.4,140.1 533.3,154.3 538.8,175.9 520.0,164.0 501.2,175.9 506.7,154.3 489.6,140.1 511.8,138.7" fill="#fff"/>
+<g fill="none" stroke="#4d6670" stroke-width="5" stroke-linecap="round">
+<path d="M180 128C212 108 244 108 270 118"/>
+<path d="M370 118C396 108 428 108 462 128"/>
+<path d="M520 216C520 300 120 300 120 216"/>
+</g>
+<polygon points="276.0,120.0 266.2,107.0 259.9,122.5" fill="#4d6670"/><polygon points="467.0,131.0 459.1,116.7 450.7,131.3" fill="#4d6670"/><polygon points="120.0,212.0 111.6,226.0 128.4,226.0" fill="#4d6670"/>
+</svg>
